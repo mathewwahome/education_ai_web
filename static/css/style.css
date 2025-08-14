@@ -1,0 +1,61 @@
+body {
+    background-color: #f8f9fa;
+}
+
+.card {
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    border: 1px solid rgba(0, 0, 0, 0.125);
+}
+
+.unit-section {
+    border-left: 4px solid #007bff;
+    padding-left: 15px;
+}
+
+.topics-list .card {
+    transition: transform 0.2s;
+}
+
+.topics-list .card:hover {
+    transform: translateX(5px);
+}
+
+.chat-message {
+    margin-bottom: 15px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.user-message {
+    background-color: #007bff;
+    color: white;
+    margin-left: 20%;
+}
+
+.ai-message {
+    background-color: #e9ecef;
+    color: #495057;
+    margin-right: 20%;
+}
+
+.topic-meta .badge {
+    margin-right: 5px;
+}
+
+#searchResults .card {
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+#searchResults .card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+footer {
+    margin-top: auto;
+}

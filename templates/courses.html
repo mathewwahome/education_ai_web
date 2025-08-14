@@ -1,0 +1,35 @@
+<!-- templates/courses.html -->
+{% extends "base.html" %}
+
+{% block title %}Courses - Education AI{% endblock %}
+
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h2><i class="fas fa-book"></i> All Courses</h2>
+</div>
+
+<div class="row">
+    {% for course in courses %}
+        <div class="col-md-6 col-lg-4 mb-4">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5 class="card-title">{{ course.name }}</h5>
+                    <p class="card-text">{{ course.description }}</p>
+                    <div class="mb-2">
+                        <small class="text-muted">
+                            <i class="fas fa-building"></i> {{ course.department }}<br>
+                            <i class="fas fa-clock"></i> {{ course.credit_hours }} Credit Hours<br>
+                            <i class="fas fa-calendar"></i> {{ course.semester }}
+                        </small>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <a href="{{ url_for('course_detail', course_id=course.id) }}" class="btn btn-primary">
+                        <i class="fas fa-eye"></i> View Details
+                    </a>
+                </div>
+            </div>
+        </div>
+    {% endfor %}
+</div>
+{% endblock %}
